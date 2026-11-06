@@ -85,3 +85,4 @@ Gesture controller patch update 92 - 11/06/2026 16:54:05
 Gesture controller patch update 93 - 11/06/2026 16:54:11
 Gesture controller patch update 94 - 11/06/2026 16:54:16
 Gesture controller patch update 95 - 11/06/2026 16:54:20
+Gesture controller patch update 96 - 11/06/2026 16:54:25
