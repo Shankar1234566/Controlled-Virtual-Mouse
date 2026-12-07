@@ -1,2 +1,3 @@
 - Profile 1: Adjusted cursor deadzone and pinch click debounce 
 - Profile 2: Adjusted cursor deadzone and pinch click debounce 
+- Profile 3: Adjusted cursor deadzone and pinch click debounce 
