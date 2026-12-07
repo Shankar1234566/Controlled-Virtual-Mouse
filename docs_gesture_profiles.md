@@ -15,3 +15,4 @@
 - Profile 15: Adjusted cursor deadzone and pinch click debounce 
 - Profile 16: Adjusted cursor deadzone and pinch click debounce 
 - Profile 17: Adjusted cursor deadzone and pinch click debounce 
+- Profile 18: Adjusted cursor deadzone and pinch click debounce 
