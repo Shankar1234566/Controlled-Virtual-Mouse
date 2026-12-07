@@ -49,3 +49,4 @@
 - Profile 49: Adjusted cursor deadzone and pinch click debounce 
 - Profile 50: Adjusted cursor deadzone and pinch click debounce 
 - Profile 51: Adjusted cursor deadzone and pinch click debounce 
+- Profile 52: Adjusted cursor deadzone and pinch click debounce 
