@@ -26,3 +26,4 @@
 - Profile 26: Adjusted cursor deadzone and pinch click debounce 
 - Profile 27: Adjusted cursor deadzone and pinch click debounce 
 - Profile 28: Adjusted cursor deadzone and pinch click debounce 
+- Profile 29: Adjusted cursor deadzone and pinch click debounce 
