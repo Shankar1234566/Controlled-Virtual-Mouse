@@ -29,3 +29,4 @@
 - Profile 29: Adjusted cursor deadzone and pinch click debounce 
 - Profile 30: Adjusted cursor deadzone and pinch click debounce 
 - Profile 31: Adjusted cursor deadzone and pinch click debounce 
+- Profile 32: Adjusted cursor deadzone and pinch click debounce 
