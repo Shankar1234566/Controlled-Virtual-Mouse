@@ -1,0 +1,1 @@
+- Profile 1: Adjusted cursor deadzone and pinch click debounce 
